@@ -2,7 +2,7 @@
 * Un jeu de réflexion
 ## il contient
 * utilisateur contre machine
-* utilisateur contre un autre
+* multijoueur hors ligne
 ## Stack technique
 ### langage de programmation
 * C#.NET
